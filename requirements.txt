@@ -1,0 +1,10 @@
+openai-whisper
+torch
+numpy
+pyaudio
+sounddevice
+scipy
+tqdm
+ffmpeg-python
+loguru
+pytest
